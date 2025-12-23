@@ -48,7 +48,7 @@ object AppModule {
 
     @Provides
     @Singleton
-    fun provideDatabase(@param:ApplicationContext context: Context): AppDatabase =
+    fun provideDatabase(@ApplicationContext context: Context): AppDatabase =
         Room.databaseBuilder(context, AppDatabase::class.java, "gitexplorer.db").build()
 
     @Provides
